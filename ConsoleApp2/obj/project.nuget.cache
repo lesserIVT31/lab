@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "T/er74Jwprq5XSf76MpGFwtWhE+iQe+ZChJEdcoNHUAJ9WCK1Sa6EdAtmwq+WC4r9eFzAI7OlUq7Wt3tOzXVUw==",
+  "dgSpecHash": "jCGeb11zPss=",
   "success": true,
-  "projectFilePath": "C:\\Users\\fliko\\source\\repos\\ConsoleApp2\\ConsoleApp2\\ConsoleApp2.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\ну типа я\\Desktop\\Lab2\\lab\\ConsoleApp2\\ConsoleApp2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ну типа я\\.nuget\\packages\\microsoft.netcore.app.ref\\5.0.0\\microsoft.netcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\ну типа я\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\5.0.0\\microsoft.windowsdesktop.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\ну типа я\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\5.0.0\\microsoft.aspnetcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\ну типа я\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\5.0.17\\microsoft.netcore.app.host.win-x64.5.0.17.nupkg.sha512"
+  ],
   "logs": []
 }
